@@ -1,0 +1,17 @@
+{
+  "client_id": "https://raw.githubusercontent.com/crgfestas/claude/index/anymarket-mcp/client.json",
+  "client_name": "Claude CRG Festas",
+  "client_uri": "https://crgfestas.com.br/",
+  "redirect_uris": [
+    "https://crgfestas.com.br/"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp:read mcp:write offline_access"
+}
